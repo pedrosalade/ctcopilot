@@ -1,0 +1,6 @@
+parameters:
+  level: 6
+  paths: [ wp-copilot-cleaner ]
+  ignoreErrors: [ '#Function .+ not found.#' ]
+  checkMissingIterableValueType: false
+  memoryLimit: 1G
